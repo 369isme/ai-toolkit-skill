@@ -1,29 +1,29 @@
-# Template Prompt Video — 6 Bagian
+# Video Prompt Template — 6 Parts
 
-Satu klip = sekitar 10 detik. Isi ke-6 bagian ini dalam urutan yang sama setiap klip, supaya karakter dan gaya tetap konsisten.
+One clip = about 10 seconds. Fill in all 6 parts in the same order for every clip, so the characters and style stay consistent.
 
-## 1. Subjek / karakter
-[Siapa yang ada di frame? Penampilan, pakaian, ciri khas. Salin persis dari character sheet yang sudah dikunci.]
+## 1. Subject / character
+[Who is in the frame? Appearance, clothing, distinguishing features. Copy exactly from the locked character sheet.]
 
-## 2. Aksi
-[Apa yang dilakukan subjek? Satu aksi utama per klip.]
+## 2. Action
+[What does the subject do? One main action per clip.]
 
-## 3. Lingkungan / latar
-[Di mana? Waktu? Cuaca? Detail latar yang penting.]
+## 3. Environment / setting
+[Where? When? Weather? Important background details.]
 
-## 4. Kamera & gerakan kamera
-[Jenis shot: wide / medium / close-up. Gerakan: static / pan left / dolly in / follow / handheld.]
+## 4. Camera & camera movement
+[Shot type: wide / medium / close-up. Movement: static / pan left / dolly in / follow / handheld.]
 
-## 5. Pencahayaan & gaya visual
-[Cahaya: pagi / senja / neon / studio. Gaya: 2D Disney/Pixar / sinematik / diorama miniatur / realistis.]
+## 5. Lighting & visual style
+[Light: morning / dusk / neon / studio. Style: 2D Disney/Pixar / cinematic / miniature diorama / realistic.]
 
-## 6. Suasana / mood & audio
-[Mood: ceria / tegang / hangat. Audio: musik, suara lingkungan, dialog / narasi.]
+## 6. Mood & audio
+[Mood: cheerful / tense / warm. Audio: music, ambient sound, dialogue / narration.]
 
 ---
 
-## Prompt final (bahasa Inggris, untuk model video)
-[Tulis gabungan 6 bagian di atas dalam 1-2 paragraf bahasa Inggris.]
+## Final prompt (English, for the video model)
+[Write the 6 parts above combined into 1-2 paragraphs in English.]
 
-## Catatan (bahasa Indonesia)
-[Versi Indonesia dari prompt di atas, untuk arsip.]
+## Notes
+[Version of the prompt above in the user's own language, for reference.]

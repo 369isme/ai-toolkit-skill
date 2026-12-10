@@ -1,28 +1,28 @@
-# Checklist Verifikasi Akhir
+# Final Verification Checklist
 
-Centang semua sebelum menyerahkan hasil ke user.
+Check everything before handing the result to the user.
 
-## Pra-produksi
-- [ ] Logline jelas dalam 1 kalimat
-- [ ] Naskah disetujui user
-- [ ] Storyboard disetujui user
-- [ ] Karakter dikunci dan sama di semua adegan
+## Pre-production
+- [ ] Logline is clear in 1 sentence
+- [ ] Script approved by the user
+- [ ] Storyboard approved by the user
+- [ ] Characters locked and the same in every scene
 
-## Produksi video
-- [ ] Prompt memakai template 6 bagian
-- [ ] Setiap klip ±10 detik, total durasi sesuai target
-- [ ] Frame tiap klip dicek (bukan cuma klaim)
-- [ ] Tidak ada karakter yang berubah bentuk / warna diam-diam
+## Video production
+- [ ] Prompt uses the 6-part template
+- [ ] Every clip is ±10 seconds, total duration matches the target
+- [ ] Every clip's frames checked (not just a claim)
+- [ ] No character silently changes shape / color
 
-## Pasca-produksi
-- [ ] Klip tersambung rapi, tidak ada lompatan aneh
-- [ ] File MP4 final bisa diputar sampai habis
-- [ ] Durasi dan resolusi dicek dengan ffprobe
-- [ ] Subtitle sinkron dengan suara (cek per kata kalau perlu)
-- [ ] Audio jelas, tidak pecah
+## Post-production
+- [ ] Clips joined neatly, no strange jumps
+- [ ] Final MP4 file plays through to the end
+- [ ] Duration and resolution checked with ffprobe
+- [ ] Subtitles in sync with the audio (check word by word if needed)
+- [ ] Audio is clear, not distorted
 
-## Kejujuran
-- [ ] Tidak ada tulisan "Terhubung" / "Selesai" palsu
-- [ ] Tidak ada angka kuota / statistik yang dikarang
-- [ ] Kredit sumber dicantumkan kalau memakai contoh bank prompt
-- [ ] Batasan yang belum terbukti ditulis jujur
+## Honesty
+- [ ] No fake "Connected" / "Done" text
+- [ ] No invented quota / statistics numbers
+- [ ] Source credits included when using prompt-bank examples
+- [ ] Unproven limits written honestly

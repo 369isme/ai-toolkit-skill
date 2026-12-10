@@ -1,28 +1,28 @@
-# Template Mega Prompt per Adegan (Animasi)
+# Mega Prompt Template per Scene (Animation)
 
-Dipakai di Tahap 4 — satu mega prompt untuk satu adegan.
+Used in Stage 4 — one mega prompt per scene.
 
-## Adegan: [nomor + judul]
-- Durasi target: ___ detik
-- Klip di adegan ini: ___ klip @ ±10 detik
+## Scene: [number + title]
+- Target duration: ___ seconds
+- Clips in this scene: ___ clips @ ±10 seconds
 
 ## Character lock
-[Tempel deskripsi karakter yang sudah dikunci. Jangan diubah di tengah adegan.]
+[Paste the locked character description. Do not change it in the middle of the scene.]
 
 ## Keyframe
-[Deskripsi frame kunci adegan ini: komposisi, pose, ekspresi, latar.]
+[Description of the scene's key frame: composition, pose, expression, setting.]
 
-## Mega prompt (bahasa Inggris)
-[Gabungan: karakter + aksi + latar + kamera + cahaya + gaya + mood, dalam 1 prompt panjang per klip. Satu klip = satu mega prompt.]
+## Mega prompt (English)
+[Combined: character + action + setting + camera + light + style + mood, in 1 long prompt per clip. One clip = one mega prompt.]
 
-### Klip 1
+### Clip 1
 ...
 
-### Klip 2
+### Clip 2
 ...
 
-## Voice-over / narasi
-[Teks narasi untuk adegan ini, kalau ada.]
+## Voice-over / narration
+[Narration text for this scene, if any.]
 
-## Musik / SFX
-[Musik latar dan efek suara per klip.]
+## Music / SFX
+[Background music and sound effects per clip.]

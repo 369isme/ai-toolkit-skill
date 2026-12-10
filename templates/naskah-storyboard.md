@@ -1,46 +1,46 @@
-# Template Naskah & Storyboard
+# Script & Storyboard Template
 
-## Logline (1 kalimat)
-[Tulis inti cerita dalam 1 kalimat. Contoh: Kurir stickman kehilangan topinya dicuri awan kecil, lalu mengejarnya sampai ke atap kota.]
+## Logline (1 sentence)
+[Write the core of the story in 1 sentence. Example: A stickman courier loses his hat to a mischievous little cloud, then chases it across the rooftops of the city.]
 
-## Karakter yang dikunci
-| Karakter | Penampilan | Warna / ciri khas | Tidak boleh berubah |
+## Locked characters
+| Character | Appearance | Colors / distinguishing features | Must not change |
 |----------|------------|-------------------|---------------------|
 | | | | |
 
-## Naskah per adegan
+## Script per scene
 
-### Adegan 1 — [Judul]
-- Durasi: ___ detik
-- Lokasi:
-- Naskah / dialog:
-- Aksi:
-- Suara / musik:
+### Scene 1 — [Title]
+- Duration: ___ seconds
+- Location:
+- Script / dialogue:
+- Action:
+- Sound / music:
 
-### Adegan 2 — [Judul]
-- Durasi: ___ detik
-- Lokasi:
-- Naskah / dialog:
-- Aksi:
-- Suara / musik:
+### Scene 2 — [Title]
+- Duration: ___ seconds
+- Location:
+- Script / dialogue:
+- Action:
+- Sound / music:
 
-(Tambah adegan sesuai kebutuhan. Total durasi target: ___ detik.)
+(Add scenes as needed. Total target duration: ___ seconds.)
 
-## Storyboard per adegan
+## Storyboard per scene
 
-### Adegan 1
-- Visual: [apa yang terlihat di frame]
-- Kamera: [wide / medium / close-up, gerakan: statis / pan / dolly / follow]
-- Pencahayaan:
+### Scene 1
+- Visual: [what is seen in the frame]
+- Camera: [wide / medium / close-up, movement: static / pan / dolly / follow]
+- Lighting:
 - Mood:
 
-### Adegan 2
+### Scene 2
 - Visual:
-- Kamera:
-- Pencahayaan:
+- Camera:
+- Lighting:
 - Mood:
 
 ## Quality gate
-- [ ] Logline jelas
-- [ ] Karakter dikunci dan konsisten
-- [ ] Naskah disetujui user sebelum lanjut ke prompt
+- [ ] Logline is clear
+- [ ] Characters are locked and consistent
+- [ ] Script approved by the user before moving on to prompts
