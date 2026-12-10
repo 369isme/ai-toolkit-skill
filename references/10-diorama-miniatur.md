@@ -1,19 +1,19 @@
-# 10 — Diorama Miniatur (Tambahan Asli)
+# 10 — Miniature Diorama (Original Addition)
 
-Bagian ini tambahan asli dari proyek user, tidak ada di 8 repo sumber.
+This is an original addition from the user's project, not in the 8 source repos.
 
-## Untuk apa?
-Bikin video / gambar gaya diorama miniatur — seperti Pasar Pagi — yang terlihat seperti dunia kecil.
+## What is it for?
+To make videos / images in miniature-diorama style — like Pasar Pagi — that look like a tiny world.
 
-## Aturan gaya
-- Selalu tulis "miniature diorama" di prompt, jangan cuma "miniatur" saja.
-- Kunci skala: semua objek harus terlihat seperti model kecil dengan depth-of-field yang dangkal.
-- Kunci pencahayaan: pagi hangat untuk Pasar Pagi, senja untuk suasana lain — jangan ganti di tengah jalan.
-- Tanpa watermark di hasil akhir.
-- Cerita harus maju. Adegan yang panjang harus punya perkembangan, bukan loop gerakan yang sama.
+## Style rules
+- Always write "miniature diorama" in the prompt, not just "miniature".
+- Lock the scale: every object must look like a small model with shallow depth of field.
+- Lock the lighting: warm morning light for Pasar Pagi, dusk for other moods — do not change it halfway through.
+- No watermark in the final result.
+- The story must move forward. A long scene must develop, not loop the same movement.
 
-## Checklist diorama
-- [ ] Gaya diorama disebut di setiap prompt
-- [ ] Warna kios / latar konsisten antar adegan
-- [ ] Karakter / figur miniaturnya proporsional dengan latar
-- [ ] Tidak ada watermark
+## Diorama checklist
+- [ ] Diorama style named in every prompt
+- [ ] Stall colors / background consistent across scenes
+- [ ] Characters / miniature figures in proportion to the setting
+- [ ] No watermark

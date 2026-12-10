@@ -1,24 +1,24 @@
-# 02 — Pra-Produksi Video
+# 02 — Video Pre-Production
 
-Sumber: muse-video-skill (LuoJiangYong, MIT)
+Source: muse-video-skill (LuoJiangYong, MIT)
 
-## Untuk apa?
-Ubah ide mentah jadi naskah, storyboard, arahan visual, dan prompt siap pakai — sebelum video dibuat.
+## What is it for?
+To turn a raw idea into a script, storyboard, visual direction, and ready-to-use prompts — before the video is made.
 
-## 6 peran kru film virtual
-- **Sutradara:** jaga keseluruhan cerita dan gaya.
-- **Penulis:** naskah dan dialog.
-- **Kamera:** jenis shot dan gerakan kamera.
-- **Art:** gaya visual, warna, latar, properti.
-- **VFX:** efek yang dibutuhkan per adegan.
-- **Suara:** musik, SFX, narasi.
+## The 6 roles of the virtual film crew
+- **Director:** guards the overall story and style.
+- **Writer:** script and dialogue.
+- **Camera:** shot types and camera movement.
+- **Art:** visual style, colors, setting, props.
+- **VFX:** effects needed per scene.
+- **Sound:** music, SFX, narration.
 
-## Output wajib
-- Logline 1 kalimat
-- Naskah per adegan
-- Storyboard per adegan (visual + kamera + suara + durasi)
-- Character sheet yang dikunci
-- 38 contoh kasus di repo aslinya bisa dipakai sebagai referensi teknik.
+## Required output
+- One-sentence logline
+- Script per scene
+- Storyboard per scene (visual + camera + sound + duration)
+- Locked character sheet
+- The 38 case studies in the original repo can be used as technique references.
 
 ## Quality gate
-User harus setuju naskah + storyboard dulu. Jangan lanjut ke prompt sebelum ini lolos.
+The user must approve the script + storyboard first. Do not move on to prompts before this passes.

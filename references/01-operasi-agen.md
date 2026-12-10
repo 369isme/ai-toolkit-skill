@@ -1,16 +1,16 @@
-# 01 — Operasi Agen
+# 01 — Agent Operations
 
-Sumber: muse-agent-operations-kit (Chisiki1, MIT)
+Source: muse-agent-operations-kit (Chisiki1, MIT)
 
-## Untuk apa?
-Biar AI bekerja rapi dalam jangka panjang, bukan cuma sekali jadi.
+## What is it for?
+To keep AI working tidily over the long term, not just once and done.
 
-## Cara kerja
-1. **Rencana dulu.** Sebelum mulai, tulis: tujuan, output yang diharapkan, batasan.
-2. **Kerjakan per langkah.** Satu langkah selesai, cek dulu sebelum lanjut.
-3. **Verifikasi hasil sendiri.** Cek file ada, bisa dibuka, isinya sesuai permintaan. Jangan serahkan hasil yang belum dicek.
-4. **Defect loop.** Kalau ada bug: temukan → catat penyebab → perbaiki → verifikasi ulang. Jangan perbaiki diam-diam tanpa cek ulang.
-5. **Bersihkan aturan lama.** Aturan / catatan yang sudah tidak dipakai harus dibuang, supaya tidak menumpuk dan membingungkan.
+## How it works
+1. **Plan first.** Before starting, write: goal, expected output, constraints.
+2. **Work step by step.** Finish one step, check it before moving on.
+3. **Verify the result yourself.** Check the file exists, opens, and matches the request. Never hand over a result that has not been checked.
+4. **Defect loop.** If there is a bug: find it → record the cause → fix it → verify again. Do not fix it silently without re-checking.
+5. **Clean up old rules.** Rules / notes that are no longer used must be thrown away, so they do not pile up and cause confusion.
 
-## Yang bukan ini
-Ini bukan aplikasi. Ini template cara kerja — dokumen panduan.
+## What this is not
+This is not an application. It is a way-of-working template — a guidance document.

@@ -1,24 +1,24 @@
-# 03 — Prompt Video
+# 03 — Video Prompt
 
-Sumber: muse-video-prompt-skill (masonmosen, MIT)
+Source: muse-video-prompt-skill (masonmosen, MIT)
 
-## Untuk apa?
-Nulis prompt video yang konsisten, sambung klip pendek jadi video panjang, dan verifikasi hasilnya.
+## What is it for?
+To write consistent video prompts, join short clips into a long video, and verify the result.
 
-## Template 6 bagian
-1. Subjek / karakter
-2. Aksi
-3. Lingkungan / latar
-4. Kamera & gerakan kamera
-5. Pencahayaan & gaya visual
-6. Suasana / mood & audio
+## The 6-part template
+1. Subject / character
+2. Action
+3. Environment / setting
+4. Camera & camera movement
+5. Lighting & visual style
+6. Mood & audio
 
-Template lengkap: `templates/video-prompt-6-bagian.md`
+Full template: `templates/video-prompt-6-bagian.md`
 
-## Aturan sambung klip
-- Satu klip ±10 detik.
-- Video 30 detik+ = 3 klip atau lebih, disambung berurutan.
-- Karakter, gaya visual, dan pencahayaan harus sama di semua klip. Salin deskripsi karakter persis, jangan tulis ulang dari ingatan.
+## Clip-joining rules
+- One clip is ±10 seconds.
+- A 30-second+ video = 3 or more clips, joined in order.
+- Characters, visual style, and lighting must be the same in every clip. Copy the character description exactly — do not rewrite it from memory.
 
-## Verifikasi
-Setelah generate, ekstrak frame dari tiap klip dan cek: karakter sama? Latar nyambung? Ada cacat visual? Kalau ada yang salah, perbaiki prompt-nya, jangan lanjut ke klip berikutnya.
+## Verification
+After generating, extract frames from each clip and check: are the characters the same? Does the setting connect? Are there visual defects? If something is wrong, fix the prompt — do not move on to the next clip.

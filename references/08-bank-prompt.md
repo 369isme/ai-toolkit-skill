@@ -1,27 +1,27 @@
-# 08 — Bank Prompt
+# 08 — Prompt Bank
 
-Sumber: muse-video-prompts (apimodels, CC-BY-4.0)
+Source: muse-video-prompts (apimodels, CC-BY-4.0)
 
-## Untuk apa?
-Cari contoh prompt Muse Video asli yang sudah terbukti, untuk ditiru cara menulisnya.
+## What is it for?
+To find real, proven Muse Video prompt examples to learn how to write them.
 
-## Isi koleksi
-204-205 prompt asli dari X, lengkap dengan kredit kreator dan link postingan aslinya. Satu file per prompt + data JSON. Ada halaman web yang bisa dicari dan difilter.
+## What the collection contains
+204-205 original prompts from X, complete with creator credits and links to the original posts. One file per prompt + JSON data. There is a searchable, filterable web page.
 
-## Kategori
+## Categories
 - Boyfriend POV
 - Selfie / vlog
 - Dance
 - Fashion
-- Transisi outfit
-- Fantasi
-- Sinematik
-- Multi-klip panjang
+- Outfit transitions
+- Fantasy
+- Cinematic
+- Long multi-clip
 - ASMR
-- Dan lain-lain — lihat data JSON di repo aslinya untuk daftar lengkap.
+- And more — see the JSON data in the original repo for the full list.
 
-## Aturan pakai
-- Tiru **strukturnya**, ganti subjek / karakter / latar dengan proyek user.
-- Jangan klaim prompt orang lain sebagai prompt sendiri.
-- Kalau dipublikasikan, cantumkan kredit kreator aslinya (wajib, lisensi CC-BY-4.0).
-- Ini koleksi referensi, bukan skill generate. Generate-nya tetap pakai Tahap 3 + Tahap 4.
+## Usage rules
+- Copy the **structure**, replace the subject / character / setting with the user's project.
+- Never claim someone else's prompt as your own.
+- If published, credit the original creator (required, CC-BY-4.0 license).
+- This is a reference collection, not a generation skill. Generation still uses Stage 3 + Stage 4.

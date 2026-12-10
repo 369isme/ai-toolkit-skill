@@ -1,22 +1,22 @@
-# 07 — Tim AI
+# 07 — AI Team
 
-Sumber: muse4ai (andrew-babo, MIT)
+Source: muse4ai (andrew-babo, MIT)
 
-## Untuk apa?
-Ubah akun AI jadi "karyawan AI" yang menetap — punya identitas, memory, dan skill sendiri.
+## What is it for?
+To turn AI accounts into "AI employees" who stay — with their own identity, memory, and skills.
 
-## Cara kerja
-1. **Buat peran dulu.** Contoh: scriptwriter, designer, researcher. Satu peran = satu tugas utama.
-2. **Isi identitas tiap peran:** nama peran, instruksi kerja, batasan, skill yang boleh dipakai, catatan / memory.
-3. **Beri tugas** lewat Claude / ChatGPT / Cursor / agen lain via MCP, REST, atau CLI.
-4. **Pindah profil** ke akun AI lain harus membawa identitas + memory-nya, bukan mulai dari nol.
+## How it works
+1. **Create roles first.** Examples: scriptwriter, designer, researcher. One role = one main task.
+2. **Fill in each role's identity:** role name, work instructions, limits, skills they may use, notes / memory.
+3. **Assign tasks** via Claude / ChatGPT / Cursor / other agents through MCP, REST, or CLI.
+4. **Moving a profile** to another AI account must carry its identity + memory with it, not start from zero.
 
-## Penting
-- Data local-first, tersimpan di komputermu sendiri. Tersedia untuk Windows dan Linux (eksperimental).
-- Ini aplikasi pihak ketiga, bukan dari Meta. Muse-nya tetap yang berpikir di balik akun masing-masing — muse4ai hanya mengelola identitas, memory, dan tugasnya.
-- Jangan klaim sebagai fitur resmi Muse.
+## Important
+- Data is local-first, stored on your own computer. Available for Windows and Linux (experimental).
+- This is a third-party application, not from Meta. Muse is still the one thinking behind each account — muse4ai only manages identity, memory, and tasks.
+- Do not claim it as an official Muse feature.
 
-## Contoh peran awal
-- Scriptwriter: nulis naskah + storyboard (pakai Tahap 2 skill ini).
-- Designer: kunci karakter + keyframe (pakai Tahap 4).
-- Researcher: cari referensi prompt dari bank prompt (Tahap 8) dan ringkas temuannya.
+## Starter roles
+- Scriptwriter: writes scripts + storyboards (use Stage 2 of this skill).
+- Designer: locks characters + keyframes (use Stage 4).
+- Researcher: finds prompt references from the prompt bank (Stage 8) and summarizes the findings.

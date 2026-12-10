@@ -1,25 +1,25 @@
-# 06 — Subtitle & Transkrip dengan WhisperX
+# 06 — Subtitles & Transcripts with WhisperX
 
-Sumber: whisperX (m-bain, BSD-2-Clause)
+Source: whisperX (m-bain, BSD-2-Clause)
 
-## Untuk apa?
-Suara rekaman jadi teks, dengan timestamp per kata — untuk subtitle dan transkrip.
+## What is it for?
+To turn recorded speech into text, with word-level timestamps — for subtitles and transcripts.
 
-## Penting
-WhisperX adalah tool Python yang diinstal terpisah. Repo ini tidak menyertakan kode WhisperX.
+## Important
+WhisperX is a Python tool installed separately. This repo does not include WhisperX code.
 
-## Kelebihan dibanding Whisper biasa
-- Timestamp akurat per kata (pakai wav2vec2 alignment).
-- Pisahkan pembicara (diarization, pakai pyannote) kalau ada banyak orang.
-- Lebih cepat (klaim sampai 70x realtime dengan large-v2 via faster-whisper).
-- Kurangi halusinasi pakai VAD.
+## Advantages over plain Whisper
+- Accurate word-level timestamps (using wav2vec2 alignment).
+- Speaker separation (diarization, using pyannote) when there are multiple speakers.
+- Faster (claimed up to 70x realtime with large-v2 via faster-whisper).
+- Fewer hallucinations, using VAD.
 
-## Alur pakai
-1. Siapkan file audio / video.
-2. Jalankan WhisperX (CLI atau Python) — pilih model sesuai kebutuhan, mulai dari yang kecil dulu kalau komputer lambat.
-3. Hasil: transkrip + timestamp per kata + label pembicara.
-4. Export ke SRT / VTT untuk subtitle.
-5. Gabungkan subtitle ke video di Tahap 5 (FFmpeg).
+## How to use it
+1. Prepare the audio / video file.
+2. Run WhisperX (CLI or Python) — choose the model for the need, starting with a small one if the computer is slow.
+3. Result: transcript + word-level timestamps + speaker labels.
+4. Export to SRT / VTT for subtitles.
+5. Merge the subtitles into the video in Stage 5 (FFmpeg).
 
-## Aturan
-Kalau ada kata yang transkripnya ragu-ragu, tandai. Jangan ditebak diam-diam lalu ditulis sebagai subtitle yang pasti.
+## Rule
+If a word in the transcript is uncertain, flag it. Do not guess silently and then write it as a subtitle that looks certain.

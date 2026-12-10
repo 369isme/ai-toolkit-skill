@@ -1,37 +1,37 @@
-# 05 — Rakit Video dengan FFmpeg
+# 05 — Assembling Video with FFmpeg
 
-Sumber: FFmpeg (FFmpeg team, LGPL/GPL)
+Source: FFmpeg (FFmpeg team, LGPL/GPL)
 
-## Untuk apa?
-Gabung klip, potong, samakan resolusi, tambah audio, export MP4 final.
+## What is it for?
+To join clips, cut, match resolution, add audio, and export the final MP4.
 
-## Penting
-FFmpeg adalah tool yang diinstal terpisah di komputermu. Repo ini tidak menyertakan kode FFmpeg.
+## Important
+FFmpeg is a tool installed separately on your computer. This repo does not include FFmpeg code.
 
-Cek instalasi:
+Check the installation:
 ```
 ffmpeg -version
 ffprobe -version
 ```
 
-## Tugas umum
-- Gabung klip berurutan jadi satu video.
-- Samakan resolusi, misalnya 720x1280 vertikal 9:16.
-- Tambah musik / voice-over.
-- Tambah subtitle dari Tahap 6.
-- Cek hasil dengan ffprobe: durasi, resolusi, ada audio atau tidak.
+## Common tasks
+- Join clips in order into one video.
+- Match the resolution, for example 720x1280 vertical 9:16.
+- Add music / voice-over.
+- Add subtitles from Stage 6.
+- Check the result with ffprobe: duration, resolution, whether there is audio.
 
-## Contoh pola perintah (sesuaikan nama file)
+## Example command patterns (adjust the file names)
 ```
-# Gabung klip (buat daftar dulu di list.txt, satu baris per file: file 'klip1.mp4')
+# Join clips (first make a list in list.txt, one line per file: file 'klip1.mp4')
 ffmpeg -f concat -safe 0 -i list.txt -c copy gabungan.mp4
 
-# Cek hasil
+# Check the result
 ffprobe gabungan.mp4
 
-# Tambah subtitle SRT ke video
+# Add SRT subtitles to the video
 ffmpeg -i gabungan.mp4 -vf subtitles=subtitle.srt -c:a copy final.mp4
 ```
 
-## Aturan
-Jangan klaim video selesai kalau file MP4 belum bisa diputar sampai habis.
+## Rule
+Never claim the video is finished if the MP4 file cannot be played through to the end.
