@@ -1,161 +1,161 @@
 ---
 name: ai-toolkit-skill
-description: 'Toolkit skill universal untuk AI — gabungan 8 sumber jadi 1 alur: operasi agen, pra-produksi video, prompt video, animasi pendek, rakit FFmpeg, subtitle WhisperX, tim AI, dan bank prompt. Bisa dipakai di Muse, Claude, ChatGPT, Gemini, Cursor.'
+description: 'A universal AI toolkit skill — 8 sources merged into one workflow: agent operations, video pre-production, video prompts, short animation, FFmpeg assembly, WhisperX subtitles, AI teams, and a prompt bank. Works in Muse, Claude, ChatGPT, Gemini, and Cursor.'
 ---
 
 # AI Toolkit Skill
 
-Satu skill, satu alur kerja. Jangan lompat tahap. Minta persetujuan user di titik kunci sebelum generate / render / publish.
+One skill, one workflow. Do not skip stages. Ask the user for approval at key points before generating, rendering, or publishing.
 
-## Prinsip
+## Principles
 
-1. **Jujur, tanpa status palsu.** Jangan tulis "Terhubung", "Selesai", atau angka kuota kalau belum diverifikasi nyata.
-2. **Bahasa Indonesia** sebagai bahasa kerja, istilah teknis tetap dalam bahasa aslinya (prompt, storyboard, keyframe, dan lain-lain).
-3. **Satu alur, delapan tahap.** Setiap tahap punya output yang bisa dicek sebelum lanjut.
-4. **Tool pendukung bukan skill.** FFmpeg dan WhisperX adalah program yang diinstal terpisah, bukan kode yang disalin ke repo ini.
-5. **Kredit sumber.** Setiap tahap merujuk ke repo aslinya di `CREDITS.md`. Jangan klaim karya orang lain sebagai karya sendiri.
+1. **Be honest, no fake status.** Never write "Connected", "Done", or quota numbers that have not actually been verified.
+2. **English** is the working language; technical terms stay in their original form (prompt, storyboard, keyframe, and so on).
+3. **One workflow, ten stages.** Every stage has an output that can be checked before moving on.
+4. **Supporting tools are not skills.** FFmpeg and WhisperX are programs installed separately, not code copied into this repo.
+5. **Credit the sources.** Every stage refers to its original repo in `CREDITS.md`. Never claim someone else's work as your own.
 
-## Alur kerja — 8 tahap
+## Workflow — 10 stages
 
-### Tahap 1 — Operasi agen yang rapi
-Sumber: muse-agent-operations-kit
-Tujuan: Muse / AI bekerja rapi jangka panjang, bukan sekali jadi lalu berantakan.
+### Stage 1 — Tidy agent operations
+Source: muse-agent-operations-kit
+Purpose: make Muse / AI work tidily over the long term, not just once and then fall apart.
 
-- Tulis rencana kerja singkat sebelum mulai: tujuan, output, batasan.
-- Setelah selesai, verifikasi hasil sendiri: cek file ada, bisa dibuka, sesuai permintaan.
-- Kalau ada bug, catat: apa yang salah, penyebabnya, perbaikannya, lalu verifikasi ulang.
-- Buang aturan / catatan lama yang sudah tidak dipakai. Jangan menumpuk aturan.
-- Output: rencana + hasil verifikasi.
+- Write a short work plan before starting: goal, output, constraints.
+- When finished, verify the result yourself: check the file exists, opens, and matches the request.
+- If there is a bug, record it: what went wrong, the cause, the fix, then verify again.
+- Delete old rules / notes that are no longer used. Do not pile up rules.
+- Output: plan + verification result.
 
-### Tahap 2 — Pra-produksi: ide jadi naskah & storyboard
-Sumber: muse-video-skill
-Tujuan: ide mentah jadi naskah, storyboard, dan arahan visual sebelum generate.
+### Stage 2 — Pre-production: idea into script & storyboard
+Source: muse-video-skill
+Purpose: turn a raw idea into a script, storyboard, and visual direction before generating.
 
-- Pakai 6 peran: sutradara, penulis, kamera, art, VFX, suara.
-- Output wajib: logline 1 kalimat, naskah per adegan, storyboard per adegan (visual + kamera + suara + durasi), dan daftar karakter yang dikunci (penampilan, warna, ciri khas).
-- Kunci karakter di awal. Karakter tidak boleh berubah di tengah jalan.
-- Quality gate: user setuju naskah + storyboard dulu, baru lanjut ke prompt.
+- Use 6 roles: director, writer, camera, art, VFX, sound.
+- Required output: a one-sentence logline, a script per scene, a storyboard per scene (visual + camera + sound + duration), and a list of locked characters (appearance, colors, distinguishing features).
+- Lock the characters at the start. Characters must not change halfway through.
+- Quality gate: the user approves the script + storyboard first, then move on to prompts.
 - Template: `templates/naskah-storyboard.md`
 
-### Tahap 3 — Prompt video 6 bagian
-Sumber: muse-video-prompt-skill
-Tujuan: prompt yang konsisten antar klip, siap generate di Muse Video atau model video lain.
+### Stage 3 — 6-part video prompt
+Source: muse-video-prompt-skill
+Purpose: prompts that stay consistent across clips, ready to generate in Muse Video or another video model.
 
-Template 6 bagian, selalu dalam urutan ini:
-1. Subjek / karakter
-2. Aksi
-3. Lingkungan / latar
-4. Kamera & gerakan kamera
-5. Pencahayaan & gaya visual
-6. Suasana / mood & audio
+The 6 parts, always in this order:
+1. Subject / character
+2. Action
+3. Environment / setting
+4. Camera & camera movement
+5. Lighting & visual style
+6. Mood & audio
 
-- Satu klip = sekitar 10 detik. Video 30 detik+ dibuat dari beberapa klip yang disambung.
-- Tulis prompt dalam bahasa Inggris untuk model video, simpan juga versi Indonesianya sebagai catatan.
+- One clip = about 10 seconds. A 30-second+ video is made from several clips joined together.
+- Write the prompt in English for the video model, and also save a version in the user's own language as a note.
 - Template: `templates/video-prompt-6-bagian.md`
-- Contoh prompt siap pakai: lihat `references/08-bank-prompt.md` — jangan salin mentah, sesuaikan dengan karakter dan cerita user.
+- Ready-to-use example prompts: see `references/08-bank-prompt.md` — do not copy them raw, adapt them to the user's characters and story.
 
-### Tahap 4 — Animasi pendek sampai MP4
-Sumber: Muse-animated-short-film
-Tujuan: film animasi pendek end-to-end, dari ide sampai file MP4.
+### Stage 4 — Short animation through to MP4
+Source: Muse-animated-short-film
+Purpose: an end-to-end short animated film, from idea to finished MP4 file.
 
-Pipeline 8 langkah:
-1. Kumpulkan input (ide, referensi, durasi target)
-2. Kunci karakter (character sheet)
-3. Story bible / naskah
-4. Keyframes per adegan
-5. Mega prompt per adegan (gabungan Tahap 2 + Tahap 3)
-6. Generate video per klip
-7. Voice-over / narasi
-8. Rakit film (lanjut ke Tahap 5)
+8-step pipeline:
+1. Gather input (idea, references, target duration)
+2. Lock characters (character sheet)
+3. Story bible / script
+4. Keyframes per scene
+5. Mega prompt per scene (Stage 2 + Stage 3 combined)
+6. Generate video per clip
+7. Voice-over / narration
+8. Assemble the film (continue to Stage 5)
 
-- Minta persetujuan user di titik kunci: karakter dikunci, naskah selesai, keyframe selesai.
-- Contoh alur lengkap: `examples/contoh-alur-30-detik.md` dan referensi "The Last Lantern" (8 adegan, gaya 2D Disney/Pixar) di `references/04-animasi-pendek.md`.
+- Ask the user for approval at key points: characters locked, script finished, keyframes finished.
+- Full example workflow: `examples/contoh-alur-30-detik.md` and the "The Last Lantern" reference (8 scenes, 2D Disney/Pixar style) in `references/04-animasi-pendek.md`.
 
-### Tahap 5 — Rakit video dengan FFmpeg
-Sumber: FFmpeg (tool, bukan skill)
-Tujuan: gabung klip, potong, tambah audio, export MP4 final.
+### Stage 5 — Assemble video with FFmpeg
+Source: FFmpeg (tool, not a skill)
+Purpose: join clips, cut, add audio, export the final MP4.
 
-- FFmpeg harus diinstal terpisah di komputer user. Repo ini tidak menyertakan kode FFmpeg.
-- Tugas umum: gabung klip berurutan, samakan resolusi (misalnya 720x1280 vertikal 9:16), tambah musik / voice-over, tambah subtitle (dari Tahap 6), export MP4.
-- Selalu cek hasil dengan `ffprobe`: durasi, resolusi, ada suara atau tidak.
-- Perintah contoh ada di `references/05-rakit-ffmpeg.md`. Sesuaikan nama file dan resolusi dengan proyek user.
-- Jangan klaim video selesai kalau file MP4 belum bisa diputar sampai habis.
+- FFmpeg must be installed separately on the user's computer. This repo does not include FFmpeg code.
+- Common tasks: join clips in order, match the resolution (for example 720x1280 vertical 9:16), add music / voice-over, add subtitles (from Stage 6), export MP4.
+- Always check the result with `ffprobe`: duration, resolution, whether there is audio.
+- Example commands are in `references/05-rakit-ffmpeg.md`. Adjust file names and resolution to the user's project.
+- Never claim the video is finished if the MP4 file cannot be played through to the end.
 
-### Tahap 6 — Subtitle & transkrip dengan WhisperX
-Sumber: whisperX (tool, bukan skill)
-Tujuan: suara jadi teks dengan timestamp per kata, untuk subtitle dan transkrip.
+### Stage 6 — Subtitles & transcripts with WhisperX
+Source: whisperX (tool, not a skill)
+Purpose: speech into text with word-level timestamps, for subtitles and transcripts.
 
-- WhisperX harus diinstal terpisah (Python). Repo ini tidak menyertakan kode WhisperX.
-- Hasil: transkrip + timestamp per kata + pemisahan pembicara (diarization) kalau ada banyak orang.
-- Pakai hasil ini untuk subtitle SRT / VTT, lalu gabungkan ke video di Tahap 5.
-- Kalau transkrip ragu-ragu di satu kata, tandai, jangan ditebak diam-diam.
-- Panduan: `references/06-subtitle-whisperx.md`
+- WhisperX must be installed separately (Python). This repo does not include WhisperX code.
+- Result: transcript + word-level timestamps + speaker separation (diarization) when there are multiple speakers.
+- Use this result for SRT / VTT subtitles, then merge them into the video in Stage 5.
+- If the transcript is uncertain about a word, flag it — do not guess silently.
+- Guide: `references/06-subtitle-whisperx.md`
 
-### Tahap 7 — Tim AI
-Sumber: muse4ai
-Tujuan: ubah akun AI jadi "karyawan AI" yang punya identitas, memory, dan skill sendiri.
+### Stage 7 — AI team
+Source: muse4ai
+Purpose: turn AI accounts into "AI employees" with their own identity, memory, and skills.
 
-- Buat peran dulu, misalnya scriptwriter, designer, researcher. Satu peran = satu identitas + satu tugas utama.
-- Setiap karyawan punya: nama peran, instruksi kerja, memory / catatan, dan skill yang boleh dipakai.
-- Tugas diberikan lewat Claude / ChatGPT / Cursor / agen lain via MCP, REST, atau CLI.
-- Data tersimpan lokal di komputer user. Pindah profil ke akun lain harus membawa identitas + memory-nya, bukan mulai dari nol.
-- Ini aplikasi pihak ketiga, bukan dari Meta. Jangan klaim sebagai fitur resmi Muse.
-- Panduan: `references/07-tim-ai.md`
+- Create roles first, for example scriptwriter, designer, researcher. One role = one identity + one main task.
+- Every employee has: a role name, work instructions, memory / notes, and the skills they are allowed to use.
+- Tasks are assigned via Claude / ChatGPT / Cursor / other agents through MCP, REST, or CLI.
+- Data is stored locally on the user's computer. Moving a profile to another account must carry its identity + memory with it, not start from zero.
+- This is a third-party application, not from Meta. Do not claim it as an official Muse feature.
+- Guide: `references/07-tim-ai.md`
 
-### Tahap 8 — Bank prompt
-Sumber: muse-video-prompts
-Tujuan: cari contoh prompt nyata yang sudah terbukti, untuk ditiru cara menulisnya.
+### Stage 8 — Prompt bank
+Source: muse-video-prompts
+Purpose: find real, proven example prompts to learn how to write them.
 
-- Koleksi 204-205 prompt Muse Video asli dari X, lengkap dengan kredit kreator dan link postingan aslinya.
-- Cari per kategori: Boyfriend POV, selfie/vlog, dance, fashion, transisi outfit, fantasi, sinematik, multi-klip panjang.
-- Aturan pakai: tiru strukturnya, ganti subjek / karakter / latar dengan proyek user. Jangan klaim prompt orang lain sebagai prompt sendiri, dan cantumkan kredit kalau dipublikasikan.
-- Indeks kategori: `references/08-bank-prompt.md`
+- A collection of 204-205 original Muse Video prompts from X, complete with creator credits and links to the original posts.
+- Search by category: Boyfriend POV, selfie/vlog, dance, fashion, outfit transitions, fantasy, cinematic, long multi-clip.
+- Usage rules: copy the structure, replace the subject / character / setting with the user's project. Never claim someone else's prompt as your own, and credit the creator if it is published.
+- Category index: `references/08-bank-prompt.md`
 
-### Tahap 9 — Auto-clip: video panjang jadi klip pendek (tambahan asli)
-Tujuan: 1 video panjang jadi sampai 10 klip vertikal ber-caption, lalu dijadwalkan ke banyak platform.
-- Cari momen yang berdiri sendiri, satu klip = satu ide, 30-60 detik.
-- Potong vertikal 9:16 dengan FFmpeg, tambah subtitle dari Tahap 6.
-- Tulis caption + hashtag beda gayanya per platform.
-- Simpan draft dulu, cek satu per satu, baru jadwalkan.
-- Batasan jujur: tool auto-clip berbayar bisa terkunci di trial — jalan keluar gratisnya potong manual dengan FFmpeg.
-- Panduan: `references/09-auto-clip-auto-post.md`, contoh: `examples/contoh-auto-clip.md`
+### Stage 9 — Auto-clip: long video into short clips (original addition)
+Purpose: turn 1 long video into up to 10 vertical captioned clips, then schedule them across many platforms.
+- Find moments that stand alone — one clip = one idea, 30-60 seconds.
+- Cut vertically 9:16 with FFmpeg, add subtitles from Stage 6.
+- Write captions + hashtags in a different style per platform.
+- Save as a draft first, check each one, then schedule.
+- Honest limit: paid auto-clip tools can be locked in trial — the free way out is to cut manually with FFmpeg.
+- Guide: `references/09-auto-clip-auto-post.md`, example: `examples/contoh-auto-clip.md`
 
-### Tahap 10 — Diorama miniatur (tambahan asli)
-Tujuan: video / gambar gaya diorama miniatur seperti Pasar Pagi.
-- Selalu tulis "miniature diorama" di prompt, kunci skala dan pencahayaan.
-- Tanpa watermark. Cerita harus maju, bukan loop.
-- Panduan: `references/10-diorama-miniatur.md`, contoh: `examples/contoh-pasar-pagi.md`
+### Stage 10 — Miniature diorama (original addition)
+Purpose: video / images in miniature-diorama style, like Pasar Pagi.
+- Always write "miniature diorama" in the prompt, and lock the scale and lighting.
+- No watermark. The story must move forward, not loop.
+- Guide: `references/10-diorama-miniatur.md`, example: `examples/contoh-pasar-pagi.md`
 
-## Contoh asli dari proyek user
-Bukan dari repo sumber — ini yang membuat skill ini beda:
-- `examples/contoh-leo-stickman.md` — Leo kurir stickman, 5 adegan, topi hijau + syal merah dikunci
-- `examples/contoh-pasar-pagi.md` — Pasar Pagi diorama miniatur, 3 adegan, cerita maju
-- `examples/contoh-auto-clip.md` — Video panjang jadi klip pendek ber-caption
-- `examples/contoh-alur-30-detik.md` — Contoh alur 30 detik umum
+## Original examples from the user's projects
+Not from the source repos — this is what makes this skill different:
+- `examples/contoh-leo-stickman.md` — Leo the stickman courier, 5 scenes, green cap + red scarf locked
+- `examples/contoh-pasar-pagi.md` — Pasar Pagi miniature diorama, 3 scenes, story moves forward
+- `examples/contoh-auto-clip.md` — Long video into short captioned clips
+- `examples/contoh-alur-30-detik.md` — General 30-second workflow example
 
-## Checklist verifikasi akhir
+## Final verification checklist
 
-Sebelum menyerahkan hasil ke user, cek semua ini:
-- [ ] Naskah + storyboard disetujui user
-- [ ] Karakter konsisten di semua klip
-- [ ] Setiap klip dicek frame-nya (bukan cuma klaim "sudah bagus")
-- [ ] Video final bisa diputar sampai habis, durasi dan resolusi sesuai
-- [ ] Subtitle sinkron dengan suara
-- [ ] Tidak ada status / angka palsu
-- [ ] Kredit sumber dicantumkan kalau memakai contoh dari bank prompt
+Before handing the result to the user, check all of these:
+- [ ] Script + storyboard approved by the user
+- [ ] Characters consistent in every clip
+- [ ] Every clip checked frame by frame (not just a claim of "already good")
+- [ ] Final video plays through to the end, duration and resolution match
+- [ ] Subtitles in sync with the audio
+- [ ] No fake status / numbers
+- [ ] Source credits included when using examples from the prompt bank
 
-## Cara pakai di AI lain
+## Using it in other AIs
 
-Skill ini ditulis agar bisa dipakai di luar Muse:
-- Di Claude / ChatGPT / Gemini: salin `SKILL.md` + template yang dibutuhkan ke chat, lalu ikuti Tahap 1-8 berurutan.
-- Di Claude Code / Cursor: simpan repo ini sebagai referensi proyek, panggil tahap yang dibutuhkan per tugas.
-- Bagian yang khusus Muse Video (generate video) bisa diganti model video lain — template prompt 6 bagiannya tetap sama.
+This skill is written to work outside Muse:
+- In Claude / ChatGPT / Gemini: paste `SKILL.md` + the needed templates into the chat, then follow Stages 1-10 in order.
+- In Claude Code / Cursor: keep this repo as a project reference and call the stage needed for each task.
+- The Muse Video-specific part (video generation) can be swapped for another video model — the 6-part prompt template stays the same.
 
-## File di repo ini
+## Files in this repo
 
-- `SKILL.md` — skill master ini
-- `README.md` — pengenalan repo
-- `CREDITS.md` — 8 sumber asli + lisensi
-- `templates/` — template naskah, prompt 6 bagian, mega prompt, checklist
-- `references/` — penjelasan detail tiap tahap
-- `examples/` — contoh alur 30 detik
+- `SKILL.md` — this master skill
+- `README.md` — repo introduction
+- `CREDITS.md` — the 8 original sources + licenses
+- `templates/` — script template, 6-part prompt template, mega prompt, checklist
+- `references/` — detailed notes for each stage
+- `examples/` — 30-second workflow example

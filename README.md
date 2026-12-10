@@ -1,66 +1,66 @@
 # AI Toolkit Skill
 
-Satu toolkit skill universal — gabungan 8 sumber jadi 1 alur kerja.
+One universal toolkit skill — 8 sources merged into 1 workflow.
 
-Bisa dipakai di **Muse, Claude, ChatGPT, Gemini, Cursor**, bukan cuma Muse.
+Works in **Muse, Claude, ChatGPT, Gemini, Cursor**, not just Muse.
 
-## Isinya apa?
+## What's inside?
 
-| # | Bagian | Kegunaan singkat |
+| # | Part | Short description |
 |---|--------|-----------------|
-| 1 | Operasi Agen | Biar AI kerjanya rapi jangka panjang, bisa cek hasil sendiri, perbaiki bug, buang aturan usang |
-| 2 | Pra-Produksi Video | Ide jadi naskah, storyboard, arahan visual — 6 peran kru film |
-| 3 | Prompt Video | Template prompt 6 bagian untuk Muse Video, sambung klip 10 detik jadi 30 detik+ |
-| 4 | Animasi Pendek | Pipeline 8 langkah dari ide sampai MP4, contoh "The Last Lantern" |
-| 5 | Rakit FFmpeg | Gabung klip, potong, tambah audio, export MP4 — FFmpeg diinstal terpisah |
-| 6 | Subtitle WhisperX | Suara jadi teks + timestamp per kata + pisah pembicara — WhisperX diinstal terpisah |
-| 7 | Tim AI | Ubah akun AI jadi karyawan AI: scriptwriter, designer, researcher |
-| 8 | Bank Prompt | 204-205 prompt Muse Video asli dari X, per kategori, siap ditiru |
-| 9 | Auto-Clip (tambahan asli) | Video panjang jadi klip vertikal ber-caption, jadwalkan ke banyak platform |
-| 10 | Diorama Miniatur (tambahan asli) | Gaya diorama miniatur seperti Pasar Pagi, tanpa watermark, cerita maju |
+| 1 | Agent Operations | Keep AI work tidy long-term, check its own results, fix bugs, drop outdated rules |
+| 2 | Video Pre-Production | Idea into script, storyboard, visual direction — 6 film-crew roles |
+| 3 | Video Prompt | 6-part prompt template for Muse Video, join 10-second clips into 30 seconds+ |
+| 4 | Short Animation | 8-step pipeline from idea to MP4, "The Last Lantern" example |
+| 5 | FFmpeg Assembly | Join clips, cut, add audio, export MP4 — FFmpeg installed separately |
+| 6 | WhisperX Subtitles | Speech into text + word-level timestamps + speaker separation — WhisperX installed separately |
+| 7 | AI Team | Turn AI accounts into AI employees: scriptwriter, designer, researcher |
+| 8 | Prompt Bank | 204-205 original Muse Video prompts from X, by category, ready to learn from |
+| 9 | Auto-Clip (original addition) | Long video into vertical captioned clips, scheduled across many platforms |
+| 10 | Miniature Diorama (original addition) | Miniature-diorama style like Pasar Pagi, no watermark, story moves forward |
 
-## Contoh asli dari proyek user
+## Original examples from the user's projects
 
-Bukan dari repo sumber — ini yang membuat skill ini beda dari aslinya:
-- Leo Kurir Stickman — 5 adegan, topi hijau + syal merah dikunci
-- Pasar Pagi Diorama Miniatur — 3 adegan, cerita maju
-- Auto-Clip — video panjang jadi klip pendek ber-caption
+Not from the source repos — this is what makes this skill different from the originals:
+- Leo the Stickman Courier — 5 scenes, green cap + red scarf locked
+- Pasar Pagi Miniature Diorama — 3 scenes, story moves forward
+- Auto-Clip — long video into short captioned clips
 
-## Alur kerja
+## Workflow
 
 ```
-Ide
- → Naskah & Storyboard (2)
- → Prompt 6 bagian (3 + contoh dari 8)
- → Generate & Animasi (4)
- → Rakit FFmpeg (5)
- → Subtitle WhisperX (6)
- → Verifikasi frame & defect loop (1)
- → Skala tim (7)
+Idea
+ → Script & Storyboard (2)
+ → 6-part Prompt (3 + examples from 8)
+ → Generate & Animate (4)
+ → FFmpeg Assembly (5)
+ → WhisperX Subtitles (6)
+ → Frame verification & defect loop (1)
+ → Scale with a team (7)
 ```
 
-## Cara pakai
+## How to use
 
-### Di Muse
-Copas link repo ini ke chat Muse, atau salin isi `SKILL.md` ke chat. Ikuti Tahap 1-8 berurutan. Minta persetujuan di titik kunci sebelum generate / render.
+### In Muse
+Paste this repo's link into a Muse chat, or copy the contents of `SKILL.md` into the chat. Follow Stages 1-10 in order. Ask for approval at key points before generating / rendering.
 
-### Di AI lain
-Salin `SKILL.md` + template yang dibutuhkan. Template prompt 6 bagiannya sama untuk semua model video — ganti model generate-nya saja.
+### In other AIs
+Copy `SKILL.md` + the templates you need. The 6-part prompt template is the same for every video model — just change the generation model.
 
-## Yang penting diketahui
+## Important to know
 
-- **Ini bukan copasan kode 8 repo.** Ini versi gabungan yang ditulis bersih, dengan fungsi yang sama dan kredit ke sumber aslinya di `CREDITS.md`.
-- **FFmpeg dan WhisperX tidak disertakan sebagai kode.** Keduanya adalah tool yang diinstal terpisah di komputermu.
-- **muse4ai adalah aplikasi pihak ketiga**, bukan dari Meta.
-- **Tidak ada status palsu.** Jangan ada tulisan "Terhubung" atau angka kuota kalau belum diverifikasi nyata.
+- **This is not a copy-paste of the 8 repos.** It is a cleanly written merged version, with the same functions and credits to the original sources in `CREDITS.md`.
+- **FFmpeg and WhisperX are not included as code.** Both are tools installed separately on your computer.
+- **muse4ai is a third-party application**, not from Meta.
+- **No fake status.** Never write "Connected" or quota numbers that have not actually been verified.
 
-## Struktur repo
+## Repo structure
 
 ```
 ai-toolkit-skill/
-├── SKILL.md                  # skill master — baca ini dulu
-├── README.md                 # file ini
-├── CREDITS.md                # 8 sumber asli + lisensi
+├── SKILL.md                  # master skill — read this first
+├── README.md                 # this file
+├── CREDITS.md                # 8 original sources + licenses
 ├── LICENSE                   # MIT
 ├── templates/
 │   ├── naskah-storyboard.md
@@ -75,15 +75,20 @@ ai-toolkit-skill/
 │   ├── 05-rakit-ffmpeg.md
 │   ├── 06-subtitle-whisperx.md
 │   ├── 07-tim-ai.md
-│   └── 08-bank-prompt.md
+│   ├── 08-bank-prompt.md
+│   ├── 09-auto-clip-auto-post.md
+│   └── 10-diorama-miniatur.md
 └── examples/
-    └── contoh-alur-30-detik.md
+    ├── contoh-alur-30-detik.md
+    ├── contoh-auto-clip.md
+    ├── contoh-leo-stickman.md
+    └── contoh-pasar-pagi.md
 ```
 
-## Kredit
+## Credits
 
-Lihat `CREDITS.md` untuk 8 repo sumber, pembuatnya, dan lisensinya masing-masing.
+See `CREDITS.md` for the 8 source repos, their authors, and their licenses.
 
-## Lisensi
+## License
 
-MIT — lihat `LICENSE`.
+MIT — see `LICENSE`.
