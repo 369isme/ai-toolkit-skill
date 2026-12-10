@@ -16,6 +16,15 @@ Bisa dipakai di **Muse, Claude, ChatGPT, Gemini, Cursor**, bukan cuma Muse.
 | 6 | Subtitle WhisperX | Suara jadi teks + timestamp per kata + pisah pembicara — WhisperX diinstal terpisah |
 | 7 | Tim AI | Ubah akun AI jadi karyawan AI: scriptwriter, designer, researcher |
 | 8 | Bank Prompt | 204-205 prompt Muse Video asli dari X, per kategori, siap ditiru |
+| 9 | Auto-Clip (tambahan asli) | Video panjang jadi klip vertikal ber-caption, jadwalkan ke banyak platform |
+| 10 | Diorama Miniatur (tambahan asli) | Gaya diorama miniatur seperti Pasar Pagi, tanpa watermark, cerita maju |
+
+## Contoh asli dari proyek user
+
+Bukan dari repo sumber — ini yang membuat skill ini beda dari aslinya:
+- Leo Kurir Stickman — 5 adegan, topi hijau + syal merah dikunci
+- Pasar Pagi Diorama Miniatur — 3 adegan, cerita maju
+- Auto-Clip — video panjang jadi klip pendek ber-caption
 
 ## Alur kerja
 

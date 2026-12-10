@@ -1,6 +1,6 @@
 ---
 name: ai-toolkit-skill
-description: Toolkit skill universal untuk AI — gabungan 8 sumber jadi 1 alur: operasi agen, pra-produksi video, prompt video, animasi pendek, rakit FFmpeg, subtitle WhisperX, tim AI, dan bank prompt. Bisa dipakai di Muse, Claude, ChatGPT, Gemini, Cursor. Pakai skill ini saat user minta bikin video, animasi, naskah/storyboard, prompt, subtitle, merapikan cara kerja AI, atau bikin tim AI.
+description: 'Toolkit skill universal untuk AI — gabungan 8 sumber jadi 1 alur: operasi agen, pra-produksi video, prompt video, animasi pendek, rakit FFmpeg, subtitle WhisperX, tim AI, dan bank prompt. Bisa dipakai di Muse, Claude, ChatGPT, Gemini, Cursor.'
 ---
 
 # AI Toolkit Skill
@@ -110,6 +110,28 @@ Tujuan: cari contoh prompt nyata yang sudah terbukti, untuk ditiru cara menulisn
 - Cari per kategori: Boyfriend POV, selfie/vlog, dance, fashion, transisi outfit, fantasi, sinematik, multi-klip panjang.
 - Aturan pakai: tiru strukturnya, ganti subjek / karakter / latar dengan proyek user. Jangan klaim prompt orang lain sebagai prompt sendiri, dan cantumkan kredit kalau dipublikasikan.
 - Indeks kategori: `references/08-bank-prompt.md`
+
+### Tahap 9 — Auto-clip: video panjang jadi klip pendek (tambahan asli)
+Tujuan: 1 video panjang jadi sampai 10 klip vertikal ber-caption, lalu dijadwalkan ke banyak platform.
+- Cari momen yang berdiri sendiri, satu klip = satu ide, 30-60 detik.
+- Potong vertikal 9:16 dengan FFmpeg, tambah subtitle dari Tahap 6.
+- Tulis caption + hashtag beda gayanya per platform.
+- Simpan draft dulu, cek satu per satu, baru jadwalkan.
+- Batasan jujur: tool auto-clip berbayar bisa terkunci di trial — jalan keluar gratisnya potong manual dengan FFmpeg.
+- Panduan: `references/09-auto-clip-auto-post.md`, contoh: `examples/contoh-auto-clip.md`
+
+### Tahap 10 — Diorama miniatur (tambahan asli)
+Tujuan: video / gambar gaya diorama miniatur seperti Pasar Pagi.
+- Selalu tulis "miniature diorama" di prompt, kunci skala dan pencahayaan.
+- Tanpa watermark. Cerita harus maju, bukan loop.
+- Panduan: `references/10-diorama-miniatur.md`, contoh: `examples/contoh-pasar-pagi.md`
+
+## Contoh asli dari proyek user
+Bukan dari repo sumber — ini yang membuat skill ini beda:
+- `examples/contoh-leo-stickman.md` — Leo kurir stickman, 5 adegan, topi hijau + syal merah dikunci
+- `examples/contoh-pasar-pagi.md` — Pasar Pagi diorama miniatur, 3 adegan, cerita maju
+- `examples/contoh-auto-clip.md` — Video panjang jadi klip pendek ber-caption
+- `examples/contoh-alur-30-detik.md` — Contoh alur 30 detik umum
 
 ## Checklist verifikasi akhir
 
