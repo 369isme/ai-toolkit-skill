@@ -1,20 +1,20 @@
-# Contoh Asli — Leo Kurir Stickman (5 Adegan)
+# Original Example — Leo the Stickman Courier (5 Scenes)
 
-Contoh ini dari proyek user sendiri, bukan dari repo sumber. Dipakai untuk menunjukkan cara pakai skill ini dengan karakter yang sudah dikunci.
+This example is from the user's own project, not from the source repos. It shows how to use this skill with characters that are already locked.
 
-## Karakter yang dikunci
-- Leo: stickman, topi hijau, syal merah, tas cokelat, membawa kotak bertuliskan "PAID 3X DO NOT OPEN"
-- Awan kecil: putih, mata bulat, usil, bisa terbang
-- Pelanggan penyihir: jubah, memberi peti yang lebih besar dengan mata kuning menyala di akhir
+## Locked characters
+- Leo: stickman, green cap, red scarf, brown satchel, carrying a box marked "PAID 3X DO NOT OPEN"
+- Little cloud: white, round eyes, mischievous, can fly
+- Wizard customer: robe, gives a bigger crate with glowing yellow eyes at the end
 
-## Alur 5 adegan (total ±40 detik)
-1. **Naik sepeda** — Leo mengayuh sepeda di jalan pesisir, membawa paket.
-2. **Paket terbuka** — Awan kecil keluar dari dalam paket dan mencuri topi Leo.
-3. **Kejar-kejaran di atap** — Leo mengejar awan melewati atap-atap rumah.
-4. **Tangkap awan** — Leo menangkap awan dan memasukkannya kembali ke dalam kotak.
-5. **Peti besar** — Pelanggan penyihir memberi peti yang lebih besar dengan mata kuning menyala.
+## 5-scene story (about 40 seconds total)
+1. **Riding a bicycle** — Leo rides his bicycle along a coastal road, carrying the package.
+2. **The package opens** — The little cloud comes out of the package and steals Leo's hat.
+3. **Rooftop chase** — Leo chases the cloud across the rooftops of houses.
+4. **Catching the cloud** — Leo catches the cloud and puts it back in the box.
+5. **The big crate** — The wizard customer gives a bigger crate with glowing yellow eyes.
 
-## Yang dipelajari dari contoh ini
-- Kunci karakter di awal: topi, syal, dan tas Leo tidak boleh berubah di semua adegan.
-- Satu adegan = satu aksi utama. Jangan memasukkan dua aksi besar dalam satu klip 10 detik.
-- Mega prompt per adegan selalu mengulang deskripsi karakter yang sama persis.
+## What this example teaches
+- Lock the characters at the start: Leo's cap, scarf, and bag must not change in any scene.
+- One scene = one main action. Do not put two big actions in one 10-second clip.
+- The mega prompt for each scene always repeats the exact same character description.

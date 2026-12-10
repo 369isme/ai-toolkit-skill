@@ -1,35 +1,35 @@
-# Contoh Alur — Video 30 Detik
+# Example Workflow — 30-Second Video
 
-Contoh ini menunjukkan cara pakai Tahap 1-8 untuk satu video pendek. Bukan cerita yang harus disalin — ganti ide dan karakternya dengan proyekmu.
+This example shows how to use Stages 1-10 for one short video. It is not a story to copy — replace the idea and characters with your own project.
 
-## Ide
-Kurir kecil mengantar paket di pasar pagi, paketnya ternyata berisi awan kecil yang suka usil.
+## Idea
+A little courier delivers a package at the morning market; the package turns out to contain a mischievous little cloud.
 
-## Tahap 2 — Naskah (ringkas)
-- Adegan 1 (10 detik): Kurir tiba di pasar pagi, memegang paket.
-- Adegan 2 (10 detik): Paket terbuka sendiri, awan kecil keluar dan mencuri topi kurir.
-- Adegan 3 (10 detik): Kurir mengejar awan melewati kios-kios, lalu menangkapnya dan memasukkan kembali ke paket.
+## Stage 2 — Script (short version)
+- Scene 1 (10 seconds): The courier arrives at the morning market, holding the package.
+- Scene 2 (10 seconds): The package opens by itself, a little cloud comes out and steals the courier's hat.
+- Scene 3 (10 seconds): The courier chases the cloud through the stalls, then catches it and puts it back in the package.
 
-Karakter dikunci: kurir bertopi hijau, syal merah, tas cokelat. Awan kecil putih, mata bulat.
+Locked characters: courier with a green cap, red scarf, brown bag. Little white cloud, round eyes.
 
-## Tahap 3 — Prompt (contoh klip 1)
-1. Subjek: kurir kecil bertopi hijau, syal merah, tas cokelat
-2. Aksi: berjalan masuk pasar pagi sambil memegang paket
-3. Latar: pasar pagi, kios warna-warni, cahaya pagi hangat
-4. Kamera: wide shot, slow dolly in
-5. Cahaya & gaya: cahaya pagi hangat, gaya diorama miniatur
-6. Mood: ceria, musik pagi yang ringan
+## Stage 3 — Prompt (clip 1 example)
+1. Subject: a little courier with a green cap, red scarf, brown bag
+2. Action: walking into the morning market while holding a package
+3. Setting: morning market, colorful stalls, warm morning light
+4. Camera: wide shot, slow dolly in
+5. Light & style: warm morning light, miniature-diorama style
+6. Mood: cheerful, light morning music
 
-## Tahap 4 — Animasi
-- Keyframe per adegan dibuat dulu, user setuju, baru generate per klip.
-- Voice-over: narasi singkat per adegan.
+## Stage 4 — Animation
+- Keyframes per scene are made first, the user approves them, then each clip is generated.
+- Voice-over: short narration per scene.
 
-## Tahap 5 — Rakit
-- Gabung 3 klip @10 detik jadi 30 detik dengan FFmpeg.
-- Cek dengan ffprobe: durasi 30 detik, 720x1280 vertikal.
+## Stage 5 — Assembly
+- Join 3 clips @10 seconds into 30 seconds with FFmpeg.
+- Check with ffprobe: 30 seconds duration, 720x1280 vertical.
 
-## Tahap 6 — Subtitle
-- Transkrip narasi dengan WhisperX, export SRT, gabung ke video final.
+## Stage 6 — Subtitles
+- Transcribe the narration with WhisperX, export SRT, merge into the final video.
 
-## Tahap 1 — Verifikasi
-- Cek checklist di `templates/checklist-verifikasi.md` sebelum diserahkan.
+## Stage 1 — Verification
+- Check the list in `templates/checklist-verifikasi.md` before handing it over.

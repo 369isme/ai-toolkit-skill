@@ -1,19 +1,19 @@
-# Contoh Asli — Pasar Pagi Diorama Miniatur
+# Original Example — Pasar Pagi Miniature Diorama
 
-Contoh ini dari proyek user sendiri: video diorama miniatur Pasar Pagi, 3 adegan, gaya miniatur.
+This example is from the user's own project: a Pasar Pagi miniature-diorama video, 3 scenes, miniature style.
 
-## Aturan gaya yang dikunci
-- Gaya: diorama miniatur, bukan realistis penuh
-- Format: vertikal 9:16
-- Tanpa watermark
-- Cerita harus maju, bukan diulang / loop
+## Locked style rules
+- Style: miniature diorama, not full realism
+- Format: vertical 9:16
+- No watermark
+- The story must move forward, not repeat / loop
 
-## Adegan
-1. **Pasar mulai ramai** — Pedagang membuka kios, pembeli mulai datang, suasana pagi hangat.
-2. **Adegan utama (dikembangkan, bukan 5 detik)** — Cerita berjalan: ada kejadian kecil di pasar yang mengubah suasana, karakter bereaksi, lalu cerita lanjut.
-3. **Penutup pagi** — Pasar makin ramai, cerita ditutup dengan suasana yang hangat.
+## Scenes
+1. **The market gets busy** — Vendors open their stalls, shoppers start arriving, warm morning atmosphere.
+2. **Main scene (developed, not 5 seconds)** — The story moves: a small incident at the market changes the mood, the characters react, then the story continues.
+3. **Morning closing** — The market gets busier, the story ends with a warm atmosphere.
 
-## Yang dipelajari dari contoh ini
-- Scene 2 yang panjang harus punya perkembangan cerita, bukan pengulangan gerakan yang sama.
-- Diorama miniatur butuh detail latar yang konsisten: warna kios, jenis barang dagangan, dan pencahayaan pagi yang sama di semua adegan.
-- Kalau satu adegan terasa pendek, tambahkan aksi kecil di tengahnya, jangan memperpanjang dengan loop.
+## What this example teaches
+- A long Scene 2 must develop the story, not repeat the same movement.
+- A miniature diorama needs consistent background details: stall colors, types of goods, and the same morning lighting in every scene.
+- If a scene feels too short, add a small action in the middle — do not stretch it with a loop.
